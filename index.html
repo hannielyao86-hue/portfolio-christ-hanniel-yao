@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Christ-Hanniel Yao, étudiant en BUT Réseaux et Télécommunications.">
+  <title>Christ-Hanniel Yao | Portfolio R&T</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
+        <span class="brand-mark">CY</span>
+        <span>Christ-Hanniel Yao</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#formation">Formation</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-grid container">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Disponible pour une alternance / formation</p>
+          <h1>Christ-Hanniel Yao</h1>
+          <p class="hero-role">Étudiant en <strong>BUT Réseaux &amp; Télécommunications</strong></p>
+          <p class="hero-intro">Je construis des bases solides en réseaux, systèmes et programmation, avec une curiosité particulière pour les infrastructures, Linux et la cybersécurité.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projets">Découvrir mes projets <span aria-hidden="true">→</span></a>
+            <button class="button button-secondary" type="button" disabled title="Ajoutez votre CV dans assets/documents/">CV à ajouter</button>
+          </div>
+          <div class="interest-list" aria-label="Domaines d'intérêt">
+            <span>Réseaux</span><span>Linux</span><span>Infrastructure</span><span>Cybersécurité</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Illustration des domaines techniques">
+          <div class="network-orbit">
+            <div class="core"><span>R&amp;T</span></div>
+            <div class="orbit-node node-one">Linux</div>
+            <div class="orbit-node node-two">Python</div>
+            <div class="orbit-node node-three">Réseaux</div>
+            <div class="orbit-node node-four">Cyber</div>
+            <div class="orbit-ring ring-one"></div>
+            <div class="orbit-ring ring-two"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apropos">
+      <div class="container about-grid">
+        <div class="section-heading reveal">
+          <p class="section-kicker">01 — À propos</p>
+          <h2>Apprendre, expérimenter, comprendre.</h2>
+        </div>
+        <div class="about-copy reveal">
+          <p>Je suis étudiant en première année de <strong>BUT Réseaux &amp; Télécommunications</strong>. Cette formation me permet d’explorer les infrastructures, l’administration des systèmes, les télécommunications et les usages professionnels des technologies numériques.</p>
+          <p>Je privilégie une approche concrète : comprendre les mécanismes, réaliser des configurations, tester mes applications et documenter clairement mes résultats. Mes objectifs sont de consolider mes bases techniques et d’évoluer vers une spécialisation en infrastructure, réseau ou cybersécurité.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="competences">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="section-kicker">02 — Mes compétences</p>
+          <h2>Trois axes pour progresser</h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card skill-admin reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><rect x="7" y="9" width="34" height="24" rx="3"/><path d="M15 39h18M24 33v6M14 18h20M14 24h12"/></svg>
+            </div>
+            <p class="skill-number">A</p>
+            <h3>Administrer</h3>
+            <p>Gérer les systèmes et les bases nécessaires au fonctionnement d’une infrastructure informatique.</p>
+            <ul><li>Linux &amp; ligne de commande</li><li>Bases systèmes et fichiers</li><li>MySQL / MariaDB</li><li>Notions de cybersécurité</li></ul>
+            <a href="#projets" class="text-link" data-category-link="administrer">Voir les projets <span>→</span></a>
+          </article>
+
+          <article class="skill-card skill-code reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M18 12l-10 12 10 12M30 12l10 12-10 12M27 8l-6 32"/></svg>
+            </div>
+            <p class="skill-number">B</p>
+            <h3>Programmer</h3>
+            <p>Développer des applications et comprendre les fondamentaux de la programmation.</p>
+            <ul><li>Java &amp; JavaFX</li><li>HTML &amp; CSS</li><li>Python — bases</li><li>SQL &amp; JavaScript</li></ul>
+            <a href="#projets" class="text-link" data-category-link="programmer">Voir les projets <span>→</span></a>
+          </article>
+
+          <article class="skill-card skill-network reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="4"/><circle cx="8" cy="10" r="3"/><circle cx="40" cy="10" r="3"/><circle cx="8" cy="38" r="3"/><circle cx="40" cy="38" r="3"/><path d="M11 12l10 9M37 12l-10 9M11 36l10-9M37 36l-10-9"/></svg>
+            </div>
+            <p class="skill-number">C</p>
+            <h3>Connecter</h3>
+            <p>Comprendre l’interconnexion des équipements et le fonctionnement des communications.</p>
+            <ul><li>Adressage IPv4</li><li>VLAN &amp; trunks — appris</li><li>Protocoles réseau</li><li>Analyse Wireshark</li></ul>
+            <a href="#formation" class="text-link">Voir mon parcours <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projets">
+      <div class="container">
+        <div class="projects-header reveal">
+          <div class="section-heading">
+            <p class="section-kicker">03 — Mes projets</p>
+            <h2>Réalisations vérifiées</h2>
+          </div>
+          <div class="project-filters" role="group" aria-label="Filtrer les projets">
+            <button type="button" class="filter active" data-filter="all">Tous</button>
+            <button type="button" class="filter" data-filter="administrer">Administrer</button>
+            <button type="button" class="filter" data-filter="programmer">Programmer</button>
+            <button type="button" class="filter" data-filter="connecter">Connecter</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal" data-category="administrer programmer">
+            <div class="project-media media-cyan">
+              <div class="media-code"><span>&lt;/&gt;</span></div>
+              <span class="project-status">Projet terminé</span>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Administrer / Programmer</p>
+              <h3>SAE Hygiène informatique</h3>
+              <p>Site pédagogique de sensibilisation aux rançongiciels, à la prévention et aux premières mesures après incident.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>Cybersécurité</span></div>
+              <a class="project-link" href="https://github.com/hannielyao86-hue/sae-hygiene-informatique" target="_blank" rel="noopener">Voir sur GitHub <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="programmer">
+            <div class="project-media media-blue">
+              <div class="media-window">
+                <div class="window-bar"><i></i><i></i><i></i></div>
+                <div class="window-content"><span></span><span></span><span></span></div>
+              </div>
+              <span class="project-status">Projet substantiel</span>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Programmer</p>
+              <h3>Home Student</h3>
+              <p>Application JavaFX de gestion de résidence : résidents, chambres, réservations, incidents, paiements et visiteurs.</p>
+              <div class="tags"><span>Java</span><span>JavaFX</span><span>SQL</span><span>JDBC</span></div>
+              <a class="project-link" href="https://github.com/hannielyao86-hue/home-student" target="_blank" rel="noopener">Voir sur GitHub <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="programmer">
+            <div class="project-media project-diagram">
+              <img src="assets/images/gym-manager-diagram.jpg" alt="Diagramme de classes du projet Gym Manager">
+            </div>
+            <div class="project-body">
+              <p class="project-category">Programmer</p>
+              <h3>Gym Manager</h3>
+              <p>Application JavaFX pour gérer les membres, activités, coachs, salles, abonnements et inscriptions sportives.</p>
+              <div class="tags"><span>Java</span><span>JavaFX</span><span>MySQL</span><span>Maven</span></div>
+              <a class="project-link" href="https://github.com/hannielyao86-hue/projet-java" target="_blank" rel="noopener">Voir sur GitHub <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="programmer">
+            <div class="project-media media-purple">
+              <div class="block-stack"><span></span><span></span><span></span></div>
+              <span class="project-status">Projet fonctionnel</span>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Programmer</p>
+              <h3>TaskManager DApp</h3>
+              <p>Application décentralisée permettant de créer et suivre des tâches via un Smart Contract Ethereum local.</p>
+              <div class="tags"><span>Solidity</span><span>Ethereum</span><span>JavaScript</span><span>Hardhat</span></div>
+              <a class="project-link" href="https://github.com/hannielyao86-hue/Projet-Block" target="_blank" rel="noopener">Voir sur GitHub <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="formation">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">04 — Formation &amp; apprentissages</p>
+          <h2>Mon parcours technique</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-year">2025 — 2026</div>
+            <div class="timeline-content">
+              <h3>BUT Réseaux &amp; Télécommunications — 1re année</h3>
+              <p>Formation initiale centrée sur les réseaux informatiques, les télécommunications, les systèmes et la programmation.</p>
+            </div>
+          </article>
+        </div>
+        <div class="learning-grid">
+          <article class="learning-card reveal">
+            <p class="learning-label">Acquis et pratiqués</p>
+            <h3>Bases techniques</h3>
+            <ul><li>Linux : navigation, fichiers et commandes fondamentales</li><li>Python : variables, conditions, boucles et fichiers</li><li>IPv4, VLAN et trunks</li><li>Wireshark : HTTP, FTP et DHCP</li></ul>
+          </article>
+          <article class="learning-card reveal">
+            <p class="learning-label">En cours de développement</p>
+            <h3>Compétences à consolider</h3>
+            <ul><li>Administration système avancée</li><li>Routage et communication inter-VLAN</li><li>Analyse approfondie des protocoles</li><li>Cybersécurité opérationnelle</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="section-kicker">05 — Contact</p>
+          <h2>Échangeons autour d’une opportunité ou d’un projet.</h2>
+          <p>Disponible pour discuter de mes apprentissages, de mes réalisations ou d’une future collaboration.</p>
+          <div class="contact-links">
+            <a href="https://github.com/hannielyao86-hue" target="_blank" rel="noopener">
+              <span>GitHub</span><strong>hannielyao86-hue ↗</strong>
+            </a>
+            <div class="contact-placeholder">
+              <span>LinkedIn</span><strong>À compléter</strong>
+            </div>
+            <div class="contact-placeholder">
+              <span>E-mail</span><strong>À compléter</strong>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contact-form">
+          <label for="name">Nom</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="Votre nom" required>
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="votre@email.com" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Votre message" required></textarea>
+          <button class="button button-primary" type="submit">Envoyer le message <span>→</span></button>
+          <p class="form-note" id="form-note" aria-live="polite">Formulaire visuel : ajoutez votre adresse e-mail avant activation.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Christ-Hanniel Yao</p>
+      <a href="#accueil">Retour en haut ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
