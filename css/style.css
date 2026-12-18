@@ -1,13 +1,13 @@
 :root {
   --navy: #081426;
   --navy-2: #10213a;
-  --blue: #176bda;
-  --cyan: #35b9dc;
+  --blue: #5a9dff;
+  --cyan: #42c8e8;
   --white: #ffffff;
-  --mist: #f4f7fb;
-  --slate: #5d6b7d;
-  --line: #dfe7f1;
-  --shadow: 0 18px 50px rgba(8, 20, 38, 0.10);
+  --mist: #0c2039;
+  --slate: #b6c6d9;
+  --line: #263d59;
+  --shadow: 0 18px 50px rgba(0, 0, 0, 0.32);
 }
 
 * { box-sizing: border-box; }
@@ -197,4 +197,58 @@ img { display: block; max-width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }.reveal { opacity: 1; transform: none; }
+}
+
+body { color: #eef5ff; background: #071529; }
+.site-header { background: rgba(7, 21, 41, .93); }
+.site-header.scrolled { box-shadow: 0 8px 28px rgba(0, 0, 0, .24); }
+.nav-links a { color: #c4d2e3; }
+.menu-toggle span { background: #eef5ff; }
+.hero {
+  background:
+    radial-gradient(circle at 82% 30%, rgba(66, 200, 232, .13), transparent 22%),
+    linear-gradient(135deg, #071529 0%, #0c2340 100%);
+}
+.hero-role { color: #c1d0e2; }
+.hero-role strong, .hero h1 { color: #f4f8ff; }
+.button-secondary { border-color: #314967; background: #10243d; color: #c4d2e3; }
+.interest-list { color: #b6c6d9; }
+.core { overflow: hidden; padding: 0; }
+.core span, .core img { width: 100%; height: 100%; }
+.core span { display: block; }
+.core img { object-fit: cover; border-radius: 28px; }
+.network-orbit { border-color: rgba(90, 157, 255, .22); }
+.network-orbit::before, .network-orbit::after { border-color: rgba(90, 157, 255, .28); }
+.orbit-node { border-color: #263d59; background: #10243d; color: #e5effc; }
+.orbit-ring { background: rgba(90, 157, 255, .25); }
+.section-tinted { background: #0a1c32; }
+.about-copy p { color: #b6c6d9; }
+.skill-card, .project-card, .learning-card { border-color: #263d59; background: #10243d; }
+.skill-card:hover { border-color: #42648a; }
+.skill-icon { background: #183453; }
+.skill-admin .skill-icon { color: #54d4ee; background: #123543; }
+.skill-network .skill-icon { color: #a9c5e8; background: #1c3049; }
+.skill-number { color: rgba(238, 245, 255, .08); }
+.skill-card li { border-color: #263d59; color: #c4d2e3; }
+.filter { border-color: #314967; color: #c4d2e3; background: #10243d; }
+.project-status { border-color: rgba(255,255,255,.18); background: rgba(7,21,41,.86); color: #eef5ff; }
+.project-body > p:not(.project-category) { color: #b6c6d9; }
+.tags span { background: #1a3552; color: #d0deef; }
+.project-link { color: #eef5ff; }
+.timeline { border-color: #314967; }
+.learning-card ul { color: #c4d2e3; }
+.contact-copy > p:not(.section-kicker), .contact-links span { color: #b6c6d9; }
+.contact-placeholder strong { color: #a2b3c8; }
+.contact-form { border-color: #263d59; background: #0c2039; }
+.contact-form input, .contact-form textarea { border-color: #314967; background: #10243d; color: #eef5ff; }
+.contact-form input::placeholder, .contact-form textarea::placeholder { color: #91a5bd; }
+.form-note { color: #a2b3c8; }
+.footer-inner { color: #a2b3c8; }
+.footer a { color: #eef5ff; }
+
+@media (max-width: 900px) {
+  .nav-links { background: #0c2039; }
+  .nav-links a { border-color: #263d59; }
+  .hero-visual { display: block; }
+  .network-orbit { width: min(430px, 82vw); }
 }
